@@ -10,3 +10,9 @@ Mini front-end project to practise the Git Flow branching model.
 ## Run locally
 
 Open `index.html` in your browser.
+
+## Changelog
+
+### v1.0.0
+- Header banner with navigation links.
+- Dark mode toggle.
