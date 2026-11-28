@@ -38,3 +38,25 @@ body {
 .nav-links a:hover {
   text-decoration: underline;
 }
+
+/* ===== Theme toggle ===== */
+
+.theme-toggle {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Dark theme ===== */
+
+[data-theme="dark"] {
+  background: #0d1117;
+  color: #6e7681;
+}
