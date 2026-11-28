@@ -4,3 +4,59 @@ body {
   padding: 2rem;
   background: #f6f8fa;
 }
+
+/* ===== Header banner ===== */
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  margin: -2rem -2rem 2rem;
+  background: #24292f;
+  color: #ffffff;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.25rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ===== Theme toggle ===== */
+
+.theme-toggle {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ffffff;
+  border-radius: 6px;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== Dark theme ===== */
+
+[data-theme="dark"] {
+  background: #0d1117;
+  color: #6e7681;
+}
